@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+<script src="script.js"></script>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 320px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #6c63ff;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #574fd6;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="form-container">
+<h2>Student Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+
+<label>Name:</label>
+<input type="text" id="name">
+
+<label>Email:</label>
+<input type="text" id="email">
+
+<label>Password:</label>
+<input type="password" id="password">
+
+<label>Mobile Number:</label>
+<input type="text" id="mobile">
+
+<input type="submit" value="Register">
+
+</form>
+</div>
+
+</body>
+</html>
